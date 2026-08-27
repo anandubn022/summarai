@@ -1,0 +1,234 @@
+.admin-sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: var(--dark-navy);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+}
+
+.admin-sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 24px 20px;
+    border-bottom: 1px solid var(--border-dark);
+}
+
+.admin-sidebar-logo-icon {
+    width: 36px;
+    height: 36px;
+    color: var(--primary-green);
+}
+
+.admin-sidebar-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-sidebar-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-green);
+    letter-spacing: 0.5px;
+}
+
+.admin-sidebar-subtitle {
+    font-size: 12px;
+    color: var(--text-light-gray);
+}
+
+.admin-sidebar-nav {
+    flex: 1;
+    padding: 20px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.admin-sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    color: var(--text-light-gray);
+    font-size: 14px;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.admin-sidebar-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--white);
+}
+
+.admin-sidebar-link.active {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--primary-green);
+}
+
+.admin-sidebar-link.active svg {
+    color: var(--primary-green);
+}
+
+.admin-sidebar-footer {
+    padding: 20px 12px;
+    border-top: 1px solid var(--border-dark);
+}
+
+.admin-sidebar-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    color: var(--text-light-gray);
+    font-size: 14px;
+    font-weight: 500;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.admin-sidebar-logout:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--white);
+}
+
+/* Mobile Toggle Button */
+.admin-sidebar-toggle {
+    display: none;
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 150;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    background: var(--dark-navy);
+    color: var(--white);
+    border: 1px solid var(--border-dark);
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Mobile Overlay */
+.admin-sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 90;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .admin-sidebar {
+        transform: translateX(-100%);
+        transition: transform var(--transition-normal);
+    }
+
+    .admin-sidebar.open {
+        transform: translateX(0);
+    }
+
+    .admin-sidebar-toggle {
+        display: flex;
+    }
+
+    .admin-sidebar-overlay {
+        display: block;
+    }
+}
+
+/* Logout Confirmation Modal */
+.logout-confirm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(2px);
+}
+
+.logout-confirm-box {
+    background: var(--white);
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    width: 90%;
+    max-width: 400px;
+    box-shadow: var(--shadow-xl);
+    text-align: center;
+    animation: fadeInScale 0.2s ease-out;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.logout-confirm-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.logout-confirm-text {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-bottom: 24px;
+}
+
+.logout-confirm-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.logout-btn-cancel,
+.logout-btn-confirm {
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.logout-btn-cancel {
+    background: var(--light-bg);
+    color: var(--text-dark);
+    border: 1px solid var(--border-gray);
+}
+
+.logout-btn-cancel:hover {
+    background: #E5E7EB;
+}
+
+.logout-btn-confirm {
+    background: #EF4444;
+    /* Red color for logout */
+    color: white;
+    border: none;
+}
+
+.logout-btn-confirm:hover {
+    background: #DC2626;
+}

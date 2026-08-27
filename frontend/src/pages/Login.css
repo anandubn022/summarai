@@ -1,0 +1,219 @@
+.login-page {
+    min-height: 100vh;
+    background: var(--dark-navy);
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.login-card {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: 48px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.login-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.login-logo svg {
+    width: 48px;
+    height: 48px;
+    color: var(--primary-green);
+}
+
+.login-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-bottom: 32px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.login-input {
+    padding: 14px 16px;
+    border: 1px solid var(--border-gray);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    background-color: var(--light-bg);
+    transition: border-color var(--transition-fast);
+}
+
+.login-input:focus {
+    outline: none;
+    border-color: var(--primary-green);
+}
+
+.login-input::placeholder {
+    color: var(--text-light-gray);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-normal);
+    margin-top: 8px;
+}
+
+.login-btn:hover {
+    background-color: var(--primary-green-hover);
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: var(--text-gray);
+}
+
+.login-footer-link {
+    color: var(--primary-green);
+    font-weight: 500;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.login-footer-link:hover {
+    color: var(--primary-green-hover);
+}
+
+/* Input with icon */
+.login-input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.login-input-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light-gray);
+}
+
+.login-input-wrapper .login-input {
+    width: 100%;
+    padding-left: 44px;
+}
+
+/* Error message */
+.login-error {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+/* Submit button */
+.login-submit-btn {
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px;
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-normal);
+    margin-top: 8px;
+}
+
+.login-submit-btn:hover:not(:disabled) {
+    background-color: var(--primary-green-hover);
+}
+
+.login-submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Spinner animation */
+.login-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Link styling */
+.login-link {
+    color: var(--primary-green);
+    font-weight: 500;
+    transition: color var(--transition-fast);
+}
+
+.login-link:hover {
+    color: var(--primary-green-hover);
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 32px 24px;
+        margin: 0 16px;
+    }
+
+    .login-title {
+        font-size: 24px;
+    }
+}

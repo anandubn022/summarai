@@ -1,0 +1,134 @@
+.processing-page {
+    min-height: 100vh;
+    background: var(--dark-navy);
+    display: flex;
+    flex-direction: column;
+}
+
+.processing-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+/* Spinner */
+.processing-spinner {
+    width: 56px;
+    height: 56px;
+    border: 4px solid rgba(255, 255, 255, 0.2);
+    border-top: 4px solid var(--primary-green);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 32px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.processing-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.processing-subtitle {
+    font-size: 16px;
+    color: var(--text-light-gray);
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+/* Steps */
+.processing-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.processing-step {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background: var(--card-dark);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+}
+
+.processing-step.complete {
+    background: var(--card-dark);
+}
+
+.processing-step.processing {
+    background: var(--card-dark);
+    border-left: 3px solid var(--primary-green);
+}
+
+.processing-step.pending {
+    background: rgba(30, 41, 59, 0.5);
+    opacity: 0.6;
+}
+
+/* Status Icons */
+.processing-step-icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.processing-step-icon.complete svg {
+    color: var(--primary-green);
+}
+
+.processing-step-icon.processing {
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid var(--primary-green);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.processing-step-icon.pending {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--text-light-gray);
+    border-radius: 50%;
+}
+
+.processing-step-label {
+    font-size: 15px;
+    color: var(--white);
+}
+
+.processing-step.pending .processing-step-label {
+    color: var(--text-light-gray);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .processing-title {
+        font-size: 24px;
+    }
+
+    .processing-steps {
+        padding: 0 16px;
+    }
+}

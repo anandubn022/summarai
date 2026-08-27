@@ -1,0 +1,118 @@
+.file-table-container {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-gray);
+}
+
+.file-table-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.file-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.file-table th {
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-gray);
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.file-table td {
+    padding: 16px;
+    font-size: 14px;
+    color: var(--text-dark);
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.file-table tr:last-child td {
+    border-bottom: none;
+}
+
+.clickable-row {
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+}
+
+.clickable-row:hover {
+    background-color: var(--background-light);
+}
+
+.file-table-filename {
+    font-weight: 500;
+}
+
+.file-table-status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.file-table-status.complete {
+    background-color: var(--success-bg);
+    color: var(--success-text);
+}
+
+.file-table-status.processing {
+    background-color: rgba(59, 130, 246, 0.1);
+    /* Blue-ish */
+    color: #2563EB;
+}
+
+.file-table-status.failed {
+    background-color: rgba(239, 68, 68, 0.1);
+    /* Red-ish */
+    color: #EF4444;
+}
+
+.file-type-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    background-color: #F3F4F6;
+    color: #6B7280;
+    border: 1px solid #E5E7EB;
+    text-transform: uppercase;
+}
+
+.file-table-action {
+    color: var(--primary-green);
+    font-weight: 500;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.file-table-action:hover {
+    color: var(--primary-green-hover);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .file-table-container {
+        padding: 16px;
+        overflow-x: auto;
+    }
+
+    .file-table {
+        min-width: 600px;
+    }
+
+    .file-table th,
+    .file-table td {
+        padding: 12px 8px;
+    }
+}

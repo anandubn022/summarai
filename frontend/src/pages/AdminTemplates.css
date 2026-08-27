@@ -1,0 +1,305 @@
+/* Buttons */
+.admin-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color var(--transition-normal);
+}
+
+.admin-btn-primary:hover {
+    background-color: var(--primary-green-hover);
+}
+
+.admin-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: transparent;
+    color: var(--text-gray);
+    border: 1px solid var(--border-gray);
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.admin-btn-secondary:hover {
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+}
+
+/* Tabs */
+.templates-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    padding: 4px;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-gray);
+    width: fit-content;
+}
+
+.templates-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-gray);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.templates-tab:hover {
+    color: var(--text-dark);
+    background: var(--light-bg);
+}
+
+.templates-tab.active {
+    background: var(--primary-green);
+    color: var(--white);
+}
+
+/* Templates Grid */
+.templates-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.template-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-gray);
+    transition: all var(--transition-normal);
+}
+
+.template-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.template-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.template-card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.template-default-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 8px;
+    background: rgba(245, 158, 11, 0.1);
+    color: #F59E0B;
+    border-radius: var(--radius-sm);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.template-card-actions {
+    display: flex;
+    gap: 4px;
+}
+
+.template-action-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    color: var(--text-gray);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.template-action-btn:hover {
+    background: var(--light-bg);
+    color: var(--text-dark);
+}
+
+.template-action-btn.delete:hover {
+    background: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+}
+
+.template-card-description {
+    font-size: 14px;
+    color: var(--text-gray);
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.template-card-meta {
+    display: flex;
+    gap: 8px;
+}
+
+.template-meta-tag {
+    padding: 4px 10px;
+    background: var(--light-bg);
+    color: var(--text-gray);
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* Modal */
+.template-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    padding: 20px;
+}
+
+.template-modal {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.template-modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+}
+
+.template-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.template-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.template-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.template-form-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.template-form-input,
+.template-form-textarea,
+.template-form-select {
+    padding: 12px 16px;
+    border: 1px solid var(--border-gray);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    background-color: var(--white);
+    color: var(--text-dark);
+    transition: border-color var(--transition-fast);
+}
+
+.template-form-input:focus,
+.template-form-textarea:focus,
+.template-form-select:focus {
+    outline: none;
+    border-color: var(--primary-green);
+}
+
+.template-form-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.template-form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text-dark);
+    cursor: pointer;
+}
+
+.template-form-checkbox input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-green);
+}
+
+.template-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .templates-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .templates-tabs {
+        width: 100%;
+    }
+
+    .templates-tab {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .templates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .template-form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .template-modal {
+        padding: 24px;
+    }
+}

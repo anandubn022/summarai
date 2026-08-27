@@ -1,0 +1,280 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 48px;
+    background-color: var(--dark-navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-logo-icon {
+    width: 32px;
+    height: 32px;
+    color: var(--primary-green);
+}
+
+.navbar-logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-green);
+    letter-spacing: 0.5px;
+}
+
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navbar-link {
+    color: var(--text-light-gray);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color var(--transition-fast);
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+    color: var(--primary-green);
+}
+
+.navbar-link.active {
+    position: relative;
+}
+
+.navbar-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-green);
+    border-radius: 2px;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-btn-login {
+    padding: 10px 24px;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--primary-green);
+    border: 2px solid var(--primary-green);
+    background: transparent;
+    transition: all var(--transition-normal);
+}
+
+.navbar-btn-login:hover {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.navbar-btn-signup {
+    padding: 10px 24px;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--white);
+    background-color: var(--primary-green);
+    border: 2px solid var(--primary-green);
+    transition: all var(--transition-normal);
+}
+
+.navbar-btn-signup:hover {
+    background-color: var(--primary-green-hover);
+    border-color: var(--primary-green-hover);
+}
+
+.navbar-btn-logout {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--white);
+    background-color: #EF4444;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.navbar-btn-logout:hover {
+    background-color: #DC2626;
+}
+
+/* Mobile Menu */
+.navbar-mobile-toggle {
+    display: none;
+    color: var(--white);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .navbar-menu {
+        display: none;
+    }
+
+    .navbar-mobile-toggle {
+        display: block;
+    }
+
+    .navbar-actions {
+        gap: 8px;
+    }
+
+    .navbar-btn-login,
+    .navbar-btn-signup {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}
+
+/* Logout Confirmation Modal */
+.logout-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.logout-modal {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    width: 100%;
+    max-width: 400px;
+    margin: 16px;
+    text-align: center;
+    position: relative;
+    animation: slideUp 0.2s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logout-modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: none;
+    border: none;
+    color: var(--text-gray);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: background-color var(--transition-fast);
+}
+
+.logout-modal-close:hover {
+    background: var(--light-bg);
+    color: var(--text-dark);
+}
+
+.logout-modal-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.logout-modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.logout-modal-message {
+    font-size: 14px;
+    color: var(--text-gray);
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.logout-modal-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.logout-modal-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.logout-modal-btn.cancel {
+    background: var(--light-bg);
+    color: var(--text-dark);
+    border: 1px solid var(--border-gray);
+}
+
+.logout-modal-btn.cancel:hover {
+    background: var(--border-gray);
+}
+
+.logout-modal-btn.confirm {
+    background: #EF4444;
+    color: var(--white);
+    border: none;
+}
+
+.logout-modal-btn.confirm:hover {
+    background: #DC2626;
+}

@@ -1,0 +1,145 @@
+.how-it-works-page {
+    min-height: calc(100vh - 64px);
+    background: var(--dark-navy);
+    padding: 80px 48px;
+}
+
+.hiw-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.hiw-header h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 16px;
+}
+
+.hiw-header p {
+    font-size: 18px;
+    color: var(--text-light-gray);
+}
+
+.hiw-steps {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    max-width: 1400px;
+    margin: 0 auto 80px;
+}
+
+.hiw-step {
+    flex: 1;
+    max-width: 280px;
+    position: relative;
+    text-align: center;
+}
+
+.step-number {
+    font-size: 64px;
+    font-weight: 800;
+    color: rgba(16, 185, 129, 0.15);
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+.step-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-green), #059669);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin: 0 auto 24px;
+    position: relative;
+    z-index: 1;
+}
+
+.step-content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 12px;
+}
+
+.step-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-light-gray);
+}
+
+.step-connector {
+    position: absolute;
+    right: -36px;
+    top: 40px;
+    color: var(--primary-green);
+    opacity: 0.5;
+}
+
+.hiw-cta {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid var(--border-dark);
+}
+
+.hiw-cta h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 24px;
+}
+
+.hiw-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 32px;
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.hiw-btn:hover {
+    background: var(--primary-green-hover);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+    .hiw-steps {
+        flex-wrap: wrap;
+    }
+
+    .step-connector {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .how-it-works-page {
+        padding: 48px 24px;
+    }
+
+    .hiw-header h1 {
+        font-size: 32px;
+    }
+
+    .hiw-steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hiw-step {
+        max-width: 100%;
+    }
+}

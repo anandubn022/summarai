@@ -1,0 +1,40 @@
+# Python virtual environment
+backend/venv/
+venv/
+.venv/
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# User uploads / generated assets
+backend/uploads/
+backend/faiss_index_*.bin
+backend/report_*.pdf
+backend/performance_results.json
+
+# Node modules and build files
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Environment variables / Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
